@@ -12,7 +12,8 @@ This page contains project for access control system. Issues concerning the subj
 
 ### Area access
 * `User` - the basic role that makes using the system possible. Generally, this will group all basic privileges for user that is logged in, and should be inherited by all remaining roles.
-* `Manager` - people with admin rights has rights to manage `User`-type users
+* `Operator` - people with access to control panel
+* `Manager` - people with admin rights has rights to manage all users except `Manager`s and `Admin`s
 * `Admin` - person with admin rights has rights to manage both `Manager`-type and `User`-type users; there will likely be only one admin
 
 ### Epic-specific
